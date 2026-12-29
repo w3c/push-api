@@ -411,7 +411,7 @@
           <p>
             A <dfn>declarative push message parser result</dfn> is a [=/tuple=] consisting of a
             <dfn data-dfn-for="declarative push message parser result">notification</dfn> (a
-            [=/notification=]) and a <dfn data-dfn-for=
+            <a href="https://notifications.spec.whatwg.org/#concept-notification">notification</a>) and a <dfn data-dfn-for=
             "declarative push message parser result">mutable</dfn> (a boolean).
           </p>
           <p>
@@ -1948,7 +1948,7 @@
         </p>
         <p>
           To <dfn>fire a push event</dfn> given a [=/service worker registration=] |registration|,
-          {{PushMessageData}} object or null |data|, and a [=/notification=] or null
+          {{PushMessageData}} object or null |data|, and a {{Notification}} object or null
           |notification|, run these steps. They return failure or a [=/push event result=].
         </p>
         <ol>
